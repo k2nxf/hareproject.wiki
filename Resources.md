@@ -4,4 +4,4 @@ FTDI FT260 [DataSheet](http://www.ftdichip.com/Support/Documents/DataSheets/ICs/
 Molex USB Shielded IO Type B Receptacle [Datasheet](http://www.mouser.com/ds/2/276/0670689000_IO_CONNECTORS-172150.pdf)  
 
 ### External Links
-[http://sound.whsites.net/articles/vca-techniques.html](VCA Techniques)
+[VCA Techniques](http://sound.whsites.net/articles/vca-techniques.html)
