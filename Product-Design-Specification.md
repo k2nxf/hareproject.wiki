@@ -1,11 +1,11 @@
-#Product Design Specification (PDS)
-##Authors: Abram Morphew, Adam Oester, Ryan Fallis, and Zachary Clark-Williams
-##Date Last Revised: 10-08-2017
+# Product Design Specification (PDS)
+## Authors: Abram Morphew, Adam Oester, Ryan Fallis, and Zachary Clark-Williams
+## Date Last Revised: 10-08-2017
 
-###This document contains requirements and specifications for the H.A.R.E. project.###
+### This document contains requirements and specifications for the H.A.R.E. project.
 
-###Design Requirements###
-###Must###
+### Design Requirements
+### Must
 - 5-12V Power Supply
 - Analog I/O
 - USB programmable on-board
@@ -16,13 +16,13 @@
 - 1 VCF - Capable of filtering signals below 16Hz and greater than 20kHz.
 - Micro-Controller must be used.
 
-###Should###
+### Should
 - 2 Loadable Effects.
 - MC Should be an Atmega328P.
 - Program-ability should utilize USB to TWI using FT260.
 - Atmega328P Pins 28 and 27 should be MUXed to allow for FT260 input for programming and ADC IO capabilities.
 - When in program mode, i.e. loading a new effect to the pedal, the USB connection to the port should disable all output pins placing the board in a program-only stasis. This will be accomplished by taping into the FT260 to MUX lines and routing that to a system interrupt pin.
 
-###May###
+### May
 - 
 
