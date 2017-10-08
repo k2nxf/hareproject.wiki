@@ -9,5 +9,5 @@ Giant TODO list
 * analyze and simulate the VCF
 * Start to Create a BOM
 * Submit our project proposal idea
-* email faust or greenberg about proposal
+* ~~email faust or greenberg about proposal~~
 
