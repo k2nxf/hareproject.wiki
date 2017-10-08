@@ -1,5 +1,6 @@
 ### Project Specific
 [Project Design Specification](https://github.com/k2nxf/hareproject/wiki/Product-Design-Specification)  
+[Bill of Materials](https://docs.google.com/document/d/1LwoUheSsrTmCxnvpKU2BBQXkDIldlElFblJ_o4rkGsc/edit#)
 
 ### Datasheets
 Atmel Atmega328P [DataSheet](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf)   
