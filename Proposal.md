@@ -1,3 +1,3 @@
 This is the project proposal for the H.A.R.E Project. 
 
-![](hareproject/documents/feature layout.jpg)
+![](https://github.com/k2nxf/hareproject/documents/feature layout.jpg)
