@@ -5,10 +5,10 @@ This is the practicum project for ECE 411 at Portland State University for Team 
 The H.A.R.E project is a programmable audio effects platform for performing musical instruments.
 
 ## Members
-Ryan Fallis - fallis@pdx.edu
-Adam Oester - oester@pdx.edu
-Abram Morphew - morphew@pdx.edu
-Zachary Clark-Williams - zwc@pdx.edu
+Ryan Fallis - fallis@pdx.edu`<br>`
+Adam Oester - oester@pdx.edu`<br>`
+Abram Morphew - morphew@pdx.edu`<br>`
+Zachary Clark-Williams - zwc@pdx.edu`<br>`
 
 ## Additional Pages
 Nothing yet. 
