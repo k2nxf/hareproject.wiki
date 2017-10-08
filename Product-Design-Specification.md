@@ -22,9 +22,10 @@
 ### Should
 - 2 Loadable effects.
 - MC Should be an Atmega328P.
+- USB plug should be Molex USB shielded IO type B receptacle.
 - Program-ability should utilize USB to TWI using FT260.
 - Atmega328P Pins 28 and 27 should be MUXed to allow for FT260 input for programming and ADC IO capabilities.
-- When in program mode, i.e. loading a new effect to the pedal, the USB connection to the port should disable all output pins placing the board in a program-only stasis. This will be accomplished by taping into the FT260 to MUX lines and routing that to a system interrupt pin.
+- When in program mode, i.e. loading a new effect to the pedal, the USB connection to the port should disable all output pins placing the board in a program-only stasis. This will be accomplished by taping into the Molex to FT260 lines and routing the input verification signal to a system interrupt pin.
 
 ### May
 - 4 Loadable effects.
