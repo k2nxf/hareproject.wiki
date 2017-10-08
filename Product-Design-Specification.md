@@ -6,13 +6,13 @@
 
 ### Design Requirements
 ### Must
-- 5-12V Power Supply
-- Analog I/O
+- 5-12V power supply
+- Analog IO
 - USB programmable on-board
 - Resolution must be greater than or equal to 10 bits.
 - Greater than or equal to 32 kHz.
-- 1 Effect Programmed and Available for Pedal.
-- 1 VCA - Controllable 4V range falling between 0 - 5V ( with approximately 20mV steps).
+- 1 Effect programmed and available for pedal.
+- 1 VCA - Controllable 4V range falling between 0 - 5V (approximately 20mV steps).
 - 1 VCF - Capable of filtering signals below 16Hz and greater than 20kHz.
 - Micro-Controller must be used.
 
