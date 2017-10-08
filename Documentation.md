@@ -1,5 +1,3 @@
-This is where HARE Project Documentation will go....
-
 ### Project Specific
 [Project Design Specification](https://github.com/k2nxf/hareproject/wiki/Product-Design-Specification)  
 
