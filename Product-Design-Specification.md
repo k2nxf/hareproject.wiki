@@ -1,10 +1,8 @@
-# Product Design Specification (PDS)
-## Authors: Abram Morphew, Adam Oester, Ryan Fallis, and Zachary Clark-Williams
-## Date Last Revised: 10-08-2017
+## Product Design Specification
+Authors: Abram Morphew, Adam Oester, Ryan Fallis, and Zachary Clark-Williams
+Date Last Revised: 10-08-2017
 
-### This document contains requirements and specifications for the H.A.R.E. project.
-
-### Design Requirements
+## Design Requirements
 ### Must
 - 5-12V power supply
 - Analog signal input from musical instrument.
