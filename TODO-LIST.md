@@ -1,6 +1,3 @@
-Giant TODO list
-
-***
 
 ## TODO Week 3:
 * ~~Start firmware~~
