@@ -32,3 +32,4 @@
 
 ## Firmware 
 * Devise a standard for initializing the hardware
+* Develop LFO generation routines. 
