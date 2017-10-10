@@ -2,12 +2,36 @@ Giant TODO list
 
 ***
 
-# TODO Week3:
-* Start firmware
+## TODO Week 3:
+* ~~Start firmware~~
 * find a mux and look into muxing ft260 into pins on atmega
 * finalize the VCA desgin
-* analyze and simulate the VCF
+* ~~analyze and simulate the VCF~~
 * Start to Create a BOM
 * Submit our project proposal idea
 * ~~email faust or greenberg about proposal~~
 
+## Module Notes
+
+### Power Supply
+* Flesh out PSU specs (e.g. Vcc = 9.6V, Vmcu = 5v, Vbias = 4.8V, Vd = 3.3V)
+* Determine if additional regulators are needed. (at least 1x LM7805)
+
+### AVR Development
+* Develop routines for controlling PWM outputs w/ control registers
+* Develop MCU to USB UART routines w/ additional circuitry
+
+### VCA
+* Design a number of sketches and simulate
+* Possible IC solutions: [LM13700](http://www.ti.com/lit/ds/symlink/lm13700.pdf)
+
+### VCF
+* Increase control voltage frequency range ( ~100 Hz < fc < 10 kHz)
+* Determine ideal diode for control voltage (CV)
+
+### Noise Filtration Technique
+* LED under PWM control into a photocell?
+* DC filters
+
+## Firmware 
+* Devise a standard for initializing the hardware
