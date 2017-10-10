@@ -16,3 +16,4 @@ Molex USB Shielded IO Type B Receptacle [Datasheet](http://www.mouser.com/ds/2/2
 
 ## External Links
 [VCA Techniques](http://sound.whsites.net/articles/vca-techniques.html)<br>
+[Open Music Labs - PWM DAC](http://wiki.openmusiclabs.com/wiki/PWMDAC)
