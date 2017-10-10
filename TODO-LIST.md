@@ -29,6 +29,7 @@
 ### Noise Filtration Technique
 * LED under PWM control into a photocell?
 * DC filters
+* Timer manipulation on MCU
 
 ## Firmware 
 * Devise a standard for initializing the hardware
