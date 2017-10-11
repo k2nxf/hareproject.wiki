@@ -21,6 +21,8 @@
 ### VCA
 * Design a number of sketches and simulate
 * Possible IC solutions: [LM13700](http://www.ti.com/lit/ds/symlink/lm13700.pdf)
+* The best likely solution is:
+![LED VCA](http://sound.whsites.net/articles/vca-f6.gif)
 
 ### VCF
 * Increase control voltage frequency range ( ~100 Hz < fc < 10 kHz)
