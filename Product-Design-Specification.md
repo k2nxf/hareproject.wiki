@@ -1,7 +1,7 @@
 ## Product Design Specification
-Authors: Abram Morphew, Adam Oester, Ryan Fallis, and Zachary Clark-Williams
-Team: #13
-Date Last Revised: 10-08-2017
+Authors: Abram Morphew, Adam Oester, Ryan Fallis, and Zachary Clark-Williams<br>
+Team: #13<br>
+Date Last Revised: 10-08-2017<br>
 
 ## Design Requirements
 ### Must
