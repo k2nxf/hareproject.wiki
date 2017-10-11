@@ -14,9 +14,10 @@
 * Flesh out PSU specs (e.g. Vcc = 9.6V, Vmcu = 5v, Vbias = 4.8V, Vd = 3.3V)
 * Determine if additional regulators are needed. (at least 1x LM7805)
 
-### AVR Development
+### MCU
 * Develop routines for controlling PWM outputs w/ control registers
-* Develop MCU to USB UART routines w/ additional circuitry
+* Develop MCU to USB UART routines 
+* MUX and digital circuitry layout
 
 ### VCA
 * Design a number of sketches and simulate
