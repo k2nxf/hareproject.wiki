@@ -1,7 +1,7 @@
 ## Team Information
-Authors: Abram Morphew, Adam Oester, Ryan Fallis, and Zachary Clark-Williams<br>
-Team: #13<br>
-Date Last Revised: 10-11-2017<br>
+**Authors:** Abram Morphew, Adam Oester, Ryan Fallis, and Zachary Clark-Williams<br>
+**Team:** #13<br>
+**Revised:** 10-11-2017<br>
 
 ![](https://raw.githubusercontent.com/k2nxf/hareproject/master/documents/feature%20layout.jpg)
 
