@@ -12,6 +12,8 @@
 * discuss project requirements
 * Create Wiki
 
+# Weekly Progress Reports
+
 ## Week 4
 * Finalize project requirements 
 * Begin researching parts 
