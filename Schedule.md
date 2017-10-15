@@ -14,6 +14,25 @@
 
 ### Weekly Progress Reports
 
+**Abram Morphew: 10/15/2017**
+--- Last Week ---
+* Revised proposal and graphic for consistency
+* Updated Resources page with external links
+* found potential VCA circuit
+* built current VCF design on breadboard
+* did initial LDR resistance test
+* started setup of Eclipse IDE for use with AVR
+
+--- Next Week ---
+* Finish testing of analog modules (VCA, VCF, DAC filter)
+* Develop routines for PWM output using AVR timers
+* Start schematics capture for in EagleCAD (at least power supply)
+* Order parts... lots and lots of parts pouring like waterfalls
+
+--- Issues ---
+* Addition of two analog pots (wet/dry and level) should be addressed
+* I would like to try using MV104 to improve frequency range of VCF
+
 ## Week 4
 * Finalize project requirements 
 * Begin researching parts 
