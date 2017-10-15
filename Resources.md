@@ -1,7 +1,8 @@
 ## Datasheets
 ### Integrated Circuits
-Atmel Atmega328P [DataSheet](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf)<br>
-FTDI FT200XD [DataSheet](http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT200XD.pdf)  <br>
+Atmel Atmega328P [Datasheet](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf)<br>
+FTDI FT232RL [Datasheet](http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT200XD.pdf) 
+TI 8:2x1 MUX [Datasheet](http://www.ti.com/lit/ds/symlink/ts3a27518e.pdf) <br>
 
 ### Transistors
 [BS170 N-Channel MOSFET Datasheet](https://www.onsemi.com/pub/Collateral/BS170-D.PDF)<br>
