@@ -35,19 +35,19 @@
 
 **Zachary Clark-Williams: 10/15/2017** <br>
 `--- Last Week ---`<br>
-`*Revise and update PDS for digital specs  
-`*Research USB to Serial IC  
-`*Update Eagle CAD Version
-`*Start PCB and schematic layout
-`*Start to understand Eclipse IDE
+`*Revise and update PDS for digital specs`<br>  
+`*Research USB to Serial IC`<br>
+`*Update Eagle CAD Version`<br>
+`*Start PCB and schematic layout`<br>
+`*Start to understand Eclipse IDE`<br>
 <br>
 `--- Next Week ---`<br>
-`*Continue Eclipse IDE exploration
-`*Finish rough draft PCB layout for digital
-`*Order parts for digital side
+`*Continue Eclipse IDE exploration`<br>
+`*Finish rough draft PCB layout for digital`<br>
+`*Order parts for digital side`<br>
 <br>
 `--- Issues ---`<br>
-`*Need parts NOW.
+`*Need parts NOW.`<br>
 
 ## Week 4
 * Finalize project requirements 
