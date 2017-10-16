@@ -33,6 +33,22 @@
 `* Addition of two analog pots (wet/dry and level) should be addressed`<br>
 `* I would like to try using MV104 to improve frequency range of VCF`<br>
 
+**Zachary Clark-Williams: 10/15/2017** <br>
+`--- Last Week ---`<br>
+`*Revise and update PDS for digital specs  
+`*Research USB to Serial IC  
+`*Update Eagle CAD Version
+`*Start PCB and schematic layout
+`*Start to understand Eclipse IDE
+<br>
+`--- Next Week ---`<br>
+`*Continue Eclipse IDE exploration
+`*Finish rough draft PCB layout for digital
+`*Order parts for digital side
+<br>
+`--- Issues ---`<br>
+`*Need parts NOW.
+
 ## Week 4
 * Finalize project requirements 
 * Begin researching parts 
