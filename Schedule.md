@@ -49,6 +49,24 @@
 `--- Issues ---`<br>
 `*Need parts NOW.`<br>
 
+**Adam Oester 10/17/2017** <br>
+`--- Last Week ---`<br>
+'* Research VCA and VCF'<br>
+'* basic research on types of distortion and how they are achieved by altering waveforms'<br>
+'* Setup EagleCAD and Eclipse IDE'<br>
+'* Get familiarized with GitHub'<br> 
+<br> 
+`--- Next Week ---`<br>
+'* Parts, Parts, Parts...Surface, Through-Hole, analog or digital'<br>
+'* Complete block diagram of system'<br>
+'* Schematics for several of the blocks'<br>
+'* Start to collect CAD footprints for known parts'<br> 
+'* Have bread-boarded versions of VCA and VCF'<br>
+'* Start layout'<br>
+<br>
+`--- Issues ---`<br>
+'* None yet :) '<br>
+
 ## Week 4
 * Finalize project requirements 
 * Begin researching parts 
