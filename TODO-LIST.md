@@ -1,7 +1,7 @@
 
 ## TODO Week 3:
 * ~~Start firmware~~
-* find a mux and look into muxing ft260 into pins on atmega
+* ~~find a mux and look into muxing ft260 into pins on atmega~~
 * ~~finalize the VCA desgin~~
 * ~~analyze and simulate the VCF~~
 * Start to Create a BOM
