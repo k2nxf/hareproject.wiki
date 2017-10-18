@@ -9,9 +9,9 @@
 * ~~email faust or greenberg about proposal~~
 
 ## TODO Week 4:
-* start breadboarding and testing modules
-* lock down analog hardware power/control voltage requirements
-* start layout designs in conjunction with enclosure
+* ~~start breadboarding and testing modules~~
+* ~~lock down analog hardware power/control voltage requirements~~
+* ~~start layout designs in conjunction with enclosure~~
 
 ## Module Notes
 
