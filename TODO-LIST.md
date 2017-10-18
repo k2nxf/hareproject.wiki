@@ -13,6 +13,14 @@
 * ~~lock down analog hardware power/control voltage requirements~~
 * ~~start layout designs in conjunction with enclosure~~
 
+## TODO Week 5:
+* order any additional parts
+* build and test AVR uploading with FT232RL breakout board
+* bread board entire prototype circuit with AVR
+* create first effect(s) for testing with prototype
+* create first draft of Eagle schematic and board layout
+* mill proto-board for sizing within enclosure
+
 ## Module Notes
 
 ### Power Supply
