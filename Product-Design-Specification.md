@@ -1,7 +1,7 @@
-## Product Design Specification
+## Team Information
 Authors: Abram Morphew, Adam Oester, Ryan Fallis, and Zachary Clark-Williams<br>
 Team: #13<br>
-Date Last Revised: 10-08-2017<br>
+Date Last Revised: 10-18-2017<br>
 
 ![](https://raw.githubusercontent.com/k2nxf/hareproject/master/documents/feature%20layout.jpg)
 
