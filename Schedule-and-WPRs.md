@@ -1,6 +1,3 @@
-# Tentative Schedule
-
-***
 ## Week 1
 * Form group
 
