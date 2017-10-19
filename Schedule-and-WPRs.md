@@ -67,6 +67,20 @@
 `--- Issues ---`<br>
 `* None yet :) `<br>
 
+**Ryan Fallis 10/18/2017** <br>
+`--- Last Week ---`<br>
+`*Research VCA and VCF
+`*
+`*
+`*
+`*
+`*
+`*
+`*
+`*
+v
+
+
 ## Week 4
 * Finalize project requirements 
 * Begin researching parts 
