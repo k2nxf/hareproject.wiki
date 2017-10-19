@@ -69,17 +69,19 @@
 
 **Ryan Fallis 10/18/2017** <br>
 `--- Last Week ---`<br>
-`*Research VCA and VCF
-`*
-`*
-`*
-`*
-`*
-`*
-`*
-`*
-v
-
+`* Research VCA and VCF `<br>
+`* Initial LDR and VCA test `<br>
+`* `<br>
+`* `<br>
+`* `<br>
+`* `<br>
+`--- Next Week ---`<br>
+`* Make sure AVR toolchain plugin works in Eclipse IDE`<br>
+`* `<br>
+`* `<br>
+`* `<br>
+`--- Issues ---`<br>
+`* This WPR is Wip `<br>
 
 ## Week 4
 * Finalize project requirements 
