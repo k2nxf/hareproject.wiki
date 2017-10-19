@@ -71,17 +71,13 @@
 `--- Last Week ---`<br>
 `* Research VCA and VCF `<br>
 `* Initial LDR and VCA test `<br>
-`* `<br>
-`* `<br>
-`* `<br>
-`* `<br>
+`* Learn how to use Git`<br>
 `--- Next Week ---`<br>
 `* Make sure AVR toolchain plugin works in Eclipse IDE`<br>
-`* `<br>
-`* `<br>
-`* `<br>
+`* Eagle CAD board layout`<br>
+`* Test design blocks`<br>
 `--- Issues ---`<br>
-`* This WPR is Wip `<br>
+`* P.A.R.T.S. - Parts Anxiety Relief Through Selection`<br>
 
 ## Week 4
 * Finalize project requirements 
