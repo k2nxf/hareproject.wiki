@@ -112,6 +112,25 @@
 `--- Issues ---`<br>
 `* Work gets in the way `<br>
 
+**Abram Morphew: 10/15/2017** <br>
+`--- Last Week ---`<br>
+`* VCF range extended in simulation by increasing feedback cap values`<br>
+`* LED/LDR range tests successful (400-100k ohms w/ blue LED)`<br>
+`* VCA bread board test with LED control successful (range 0.3 - 1 V out)`<br>
+`* Finished schematic for analog modules`<br>
+<br>
+`--- Next Week ---`<br>
+`* Finish up schematic for digital module and PSU`<br>
+`* Update Documentation section of Wiki with schematic`<br>
+`* Part order submitted for approval and placed with distributor`<br>
+`* Develop firmware for PWM control of LED for testing`<br>
+`* Start outlining Test Plan section of Wiki`<br>
+`* Test VCA output under MCU control`<br>
+<br>
+`--- Issues ---`<br>
+`* Need to re-configure AVR toolchain under Linux`<br>
+
+
 ## Week 5
 * Finalize Schematic and layout
 * Order parts
