@@ -96,6 +96,21 @@
 `--- Issues ---`<br>
 `*Need more time.`<br>
 
+**Adam Oester 10/23/2017** <br>
+`--- Last Week ---`<br>
+`* Parts, Parts, Parts...Surface, Through-Hole, analog or digital`<br>
+`* Complete block diagram of system`<br>
+`* Schematics for several of the blocks`<br>
+`* Start to collect CAD footprints for known parts`<br> 
+`* Have bread-boarded versions of VCA and VCF`<br>
+`* Start layout`<br>
+<br> 
+`--- Next Week ---`<br>
+`* Write basic code to test VCF and VCA modules with PWM control`<br>
+`* Finish schematics`<br>
+<br>
+`--- Issues ---`<br>
+`* Work gets in the way `<br>
 
 ## Week 5
 * Finalize Schematic and layout
