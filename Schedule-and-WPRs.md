@@ -131,6 +131,20 @@
 `* Need to re-configure AVR toolchain under Linux`<br>
 <br>
 
+**Ryan Fallis 10/23/2017** <br>
+`--- Last Week ---`<br>
+`* Make sure AVR toolchain plugin works in Eclipse IDE`<br>
+`* Get more familiar with Eagle CAD and Git
+`* Test design blocks`<br>
+`--- Next Week ---`<br>
+`* Test VCA and VCF with PWM control a la Arduino<br>
+`* Double check parts list`<br>
+`* Schematics on lock`<br>
+`--- Issues ---`<br>
+`* Need to find sustainable method for less sleep`<br>
+`* Haven't been listening to enough Metal lately`<br>
+
+
 ## Week 5
 * Finalize Schematic and layout
 * Order parts
