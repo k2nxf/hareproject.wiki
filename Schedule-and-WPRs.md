@@ -134,7 +134,7 @@
 **Ryan Fallis 10/23/2017** <br>
 `--- Last Week ---`<br>
 `* Make sure AVR toolchain plugin works in Eclipse IDE`<br>
-`* Get more familiar with Eagle CAD and Git
+`* Get more familiar with Eagle CAD and Git`<br>
 `* Test design blocks`<br>
 `--- Next Week ---`<br>
 `* Test VCA and VCF with PWM control a la Arduino<br>
