@@ -83,6 +83,20 @@
 * Begin board layout
 * Begin prototyping
 
+**Zachary Clark-Williams: 10/22/2017** <br>
+`--- Last Week ---`<br>
+`*Continue Eclipse IDE exploration`<br>
+`*Finish rough draft PCB layout for digital`<br>
+`*Order parts for digital side`<br>
+<br>
+`--- Next Week ---`<br>
+`*Revise and Finish PCB schematic and digital section of board layout`<br>
+`*Start working on code`<br>
+<br>
+`--- Issues ---`<br>
+`*Need more time.`<br>
+
+
 ## Week 5
 * Finalize Schematic and layout
 * Order parts
