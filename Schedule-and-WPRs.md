@@ -136,14 +136,16 @@
 `* Make sure AVR toolchain plugin works in Eclipse IDE`<br>
 `* Get more familiar with Eagle CAD and Git`<br>
 `* Test design blocks`<br>
+<br>
 `--- Next Week ---`<br>
 `* Test VCA and VCF with PWM control a la Arduino<br>
 `* Double check parts list`<br>
 `* Schematics on lock`<br>
+<br>
 `--- Issues ---`<br>
 `* Need to find sustainable method for less sleep`<br>
 `* Haven't been listening to enough Metal lately`<br>
-
+<br>
 
 ## Week 5
 * Finalize Schematic and layout
