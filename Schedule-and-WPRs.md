@@ -112,7 +112,7 @@
 `--- Issues ---`<br>
 `* Work gets in the way `<br>
 
-**Abram Morphew: 10/15/2017** <br>
+**Abram Morphew: 10/23/2017** <br>
 `--- Last Week ---`<br>
 `* VCF range extended in simulation by increasing feedback cap values`<br>
 `* LED/LDR range tests successful (400-100k ohms w/ blue LED)`<br>
@@ -129,7 +129,7 @@
 <br>
 `--- Issues ---`<br>
 `* Need to re-configure AVR toolchain under Linux`<br>
-
+<br>
 
 ## Week 5
 * Finalize Schematic and layout
