@@ -138,7 +138,7 @@
 `* Test design blocks`<br>
 <br>
 `--- Next Week ---`<br>
-`* Test VCA and VCF with PWM control a la Arduino<br>
+`* Test VCA and VCF with PWM control a la Arduino`<br>
 `* Double check parts list`<br>
 `* Schematics on lock`<br>
 <br>
