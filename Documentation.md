@@ -4,6 +4,6 @@
 
 ### Datasheets
 Atmel Atmega328P [DataSheet](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf)   
-FTDI FT200XD [DataSheet](http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT200XD.pdf)  
+FTDI FT232R [DataSheet](http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232RL.pdf)  
 Molex USB Shielded IO Type B Receptacle [Datasheet](http://www.mouser.com/ds/2/276/0670689000_IO_CONNECTORS-172150.pdf)  
 TI 6:2x1 MUX [Datasheet](http://www.ti.com/lit/ds/symlink/ts3a27518e.pdf)  
