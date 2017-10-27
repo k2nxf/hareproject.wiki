@@ -9,4 +9,4 @@ Molex USB Shielded IO Type B Receptacle [Datasheet](http://www.mouser.com/ds/2/2
 TI 6:2x1 MUX [Datasheet](http://www.ti.com/lit/ds/symlink/ts3a27518e.pdf)  
 
 ### Schematics
-[Initial EagleCAD Schematic][https://github.com/k2nxf/hareproject/blob/master/schematics/HARE_schematic_10172017.sch]
+[Initial EagleCAD Schematic](https://github.com/k2nxf/hareproject/blob/master/schematics/HARE_schematic_10172017.sch)
