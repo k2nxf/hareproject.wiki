@@ -1,1 +1,25 @@
-HARE Project Test Plans will go here...
+
+## Voltage-controlled Amplifier (VCA)
+### Test Case
+* Unity gain
+* Control voltage range 0-5V 
+* 0.2V per step with 1V input @ frequency of 1kHz
+
+### Test Results 10/16/17 (Pass)
+* Gain: 0.992
+* 0.14V per step
+
+## Voltage-controlled Filter (VCF)
+### Test Case
+* Cutoff frequency of < 100 Hz and > 10 kHz over control voltage range
+* Control voltage range (0-5V)
+
+### Test Results 10/31
+* Not yet performed
+
+## PWM DAC Filter
+### Test Case
+* -60dB at 32.5 kHz
+
+### Test Results
+* Not yet performed
