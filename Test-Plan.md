@@ -1,4 +1,16 @@
 
+## LDR Resistance
+### Test Case
+* determine LDR resistance range using multiple color LEDs
+* Vcc = 5V with max current of 30 mA
+
+### Test Results 10/16/2017
+| LED Color | Range (Ohms) | 
+|-----------|--------------|
+| Blue      | 380 - 100k   |
+| Yellow    | 500 - 100k   |
+| Red       | 600 - 100k   |
+
 ## Voltage-controlled Amplifier (VCA)
 ### Test Case
 * Unity gain
@@ -23,3 +35,18 @@
 
 ### Test Results
 * Not yet performed
+
+## Analog Input/Output Circuitry 
+### Test Case
+* Input signal pass-through at unity gain or better
+
+### Test Result 
+* Not yet performed
+
+## Digital Signal Processor
+### Test Case
+* Input to output pass-through 
+
+### Test Result 
+* Not yet performed
+
