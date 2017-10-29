@@ -29,3 +29,10 @@ TI 6:2x1 MUX [Datasheet](http://www.ti.com/lit/ds/symlink/ts3a27518e.pdf)
 
 ### Test Results 10/31
 * Not yet performed
+
+## PWM DAC Filter
+### Test Case
+* -60dB at 32.5 kHz
+
+### Test Results
+* Not yet performed
