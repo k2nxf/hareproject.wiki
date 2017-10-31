@@ -152,6 +152,23 @@
 * Order parts
 * Send layout out for fabrication
 
+**Abram Morphew: 10/30/2017** <br>
+`--- Last Week ---`<br>
+`* Performed initial tests of PWM DAC filter`<br>
+`* Created DSP pass-through application for ATMega328`<br>
+`* ordered first round of parts`<br>
+`* finished first draft of analog modules in schematic`<br>
+`* milled FT232 breakout board for breadboard testing of MCU flash ops`<br>
+<br>
+`--- Next Week ---`<br>
+`* continued revision of PWM DAC for improved noise performance`<br>
+`* start organizing code to include specific effect modules`<br>
+`* adjust ADC input circuitry to prevent aliasing products`<br>
+<br>
+`--- Issues ---`<br>
+`* DAC noise is an issue but seems manageable at this point`<br>
+<br>
+
 ## Week 6
 * Documentation recheck
 * Rest before the boards arrive
