@@ -181,6 +181,18 @@
 `--- Issues ---`<br>
 `*Need more time`<br>
 
+**Ryan Fallis 10/31/2017** <br>
+`--- Last Week ---`<br>
+`* Confirm BOM for parts ordered from Mouser `<br>
+`* Troubleshoot Eclipse IDE AVR plugin issue `<br>
+`* Initial Pot controlled PWM output test`<br>
+`--- Next Week ---`<br>
+`* Test VCA in/out with 0-5V stepped PWM LDR control`<br>
+`* Test PWM DAC Filter`<br>
+`* Test VCF / integrated VCF & VCA`<br>
+`--- Issues ---`<br>
+`* N/A `<br>
+
 ## Week 6
 * Documentation recheck
 * Rest before the boards arrive
