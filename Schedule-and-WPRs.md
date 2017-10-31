@@ -169,6 +169,18 @@
 `* DAC noise is an issue but seems manageable at this point`<br>
 <br>
 
+**Zachary Clark-Williams: 10/30/2017** <br>
+`--- Last Week ---`<br>
+`*Revise and Finish PCB schematic and digital section of board layout`<br>
+`*Start working on code`<br>
+<br>
+`--- Next Week ---`<br>
+`*Continue developing initialization script`<br>
+`*R&D External SRAM Expansion`<br>
+<br>
+`--- Issues ---`<br>
+`*Need more time`<br>
+
 ## Week 6
 * Documentation recheck
 * Rest before the boards arrive
