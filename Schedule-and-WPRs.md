@@ -186,10 +186,12 @@
 `* Confirm BOM for parts ordered from Mouser `<br>
 `* Troubleshoot Eclipse IDE AVR plugin issue `<br>
 `* Initial Pot controlled PWM output test`<br>
+<br>
 `--- Next Week ---`<br>
 `* Test VCA in/out with 0-5V stepped PWM LDR control`<br>
 `* Test PWM DAC Filter`<br>
 `* Test VCF / integrated VCF & VCA`<br>
+<br>
 `--- Issues ---`<br>
 `* N/A `<br>
 
