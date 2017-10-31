@@ -195,6 +195,21 @@
 `--- Issues ---`<br>
 `* N/A `<br>
 
+**Adam Oester 10/31/2017** <br>
+`--- Last Week ---`<br>
+`* Write basic code to test VCF and VCA modules with PWM control`<br>
+`* Finish schematics`<br>
+`* Layout FT232 Breakout board`<br>
+`* Created detailed schedule and Gantt chart`<br>
+<br> 
+`--- Next Week ---`<br>
+`* Test/breadboard Analog input`<br>
+`* Test/breadboard PWM DAC Filter`<br>
+`* Test/breadboard Analog output`<br>
+<br>
+`--- Issues ---`<br>
+`* Still waiting on FT232 to arrive to solder breakout board `<br>
+
 ## Week 6
 * Documentation recheck
 * Rest before the boards arrive
