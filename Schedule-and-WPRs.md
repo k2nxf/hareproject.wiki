@@ -1,3 +1,5 @@
+# [Gantt chart of project schedule](https://github.com/k2nxf/hareproject/blob/master/documents/Project_schedule_full.pdf)
+
 ## Week 1
 * Form group
 
