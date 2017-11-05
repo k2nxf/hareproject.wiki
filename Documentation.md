@@ -9,3 +9,7 @@
 ## Prototype and Test
 ![Prototype Testing Board](http://abrammorphew.com/notes/wp-content/uploads/2017/11/hare_project-dev_board.jpg)
 The picture above shows a prototyping setup created by mounting some breadboards and an Arduino Duemilanove. 
+
+
+## Project Block Diagram
+![Block Diagram](https://github.com/k2nxf/hareproject/blob/master/documents/Homework%205%20-%20Team%2013.pdf)
