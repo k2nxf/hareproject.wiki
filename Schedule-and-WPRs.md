@@ -214,21 +214,30 @@
 
 ## Week 6
 * Documentation recheck
-* Rest before the boards arrive
+* Control testing documentation for VCA, VCF, PWMDAC, PSU
+* Testing for analog output
+* Second design review
+* Hardware initialization and DSP effect development
 
 ## Week 7
-* Assembly of first board
-* Begin testing and debug
+* Layout board with completed modules
+* Continue testing and debug
 
 ## Week 8
-* Assemble other boards
+* Assembly of first prototype board
 * Continue testing and debug
 
 ## Week 9
 * Finish assembly of all boards
 * Final testing and debugging
+* Send off boards to Oshpark
 
 ## Week 10
+* Integrate hardware
+* Complete final builds
+* Final documentation review
+
+## Week 11
 * Present and Demo Project
 
 
