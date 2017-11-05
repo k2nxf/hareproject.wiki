@@ -11,5 +11,5 @@
 The picture above shows a prototyping setup created by mounting some breadboards and an Arduino Duemilanove. 
 
 
-## Project Block Diagram Link
+## Project Block Diagram
 [Link to block digram pdf](https://github.com/k2nxf/hareproject/blob/master/documents/Homework%205%20-%20Team%2013.pdf)
