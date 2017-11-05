@@ -12,4 +12,4 @@ The picture above shows a prototyping setup created by mounting some breadboards
 
 
 ## Project Block Diagram
-![Block Diagram](https://github.com/k2nxf/hareproject/blob/master/documents/Homework%205%20-%20Team%2013.pdf)
+![Link to block digram pdf](https://github.com/k2nxf/hareproject/blob/master/documents/Homework%205%20-%20Team%2013.pdf)
