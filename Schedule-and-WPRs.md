@@ -221,7 +221,7 @@
 
 **Ryan Fallis 11/05/2017** <br>
 `--- Last Week ---`<br>
-`* Test VCA with PWM control voltage`<br>
+`* Tested VCA with PWM control voltage`<br>
 `* Got more familiar with Eagle CAD and Git`<br>
 <br>
 `--- Next Week ---`<br>
