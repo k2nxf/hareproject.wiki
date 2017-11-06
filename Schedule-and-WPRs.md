@@ -234,6 +234,23 @@
 `* Need to reduce noise `<br>
 <br>
 
+**Abram Morphew: 11/05/2017** <br>
+`--- Last Week ---`<br>
+`* Tested PWMDAC filter and analog input/output circuitry`<br>
+`* Made preparations for milling FT232 breakout board `<br>
+`* Investigated noise sources in DAC output`<br>
+`* Setup Autoleveller AE in order to ensure accurate milling with CNC machine`<br>
+<br>
+`--- Next Week ---`<br>
+`* Make a complete prototype circuit on breadboard`<br>
+`* Update schematic with minor changes needed after module testing`<br>
+`* Organize code blocks for effects library`<br>
+<br>
+`--- Issues ---`<br>
+`* Milling 16 mil traces for surface mount components is a challenge. `<br>
+<br>
+
+
 ## Week 7
 * Layout board with completed modules
 * Continue testing and debug
