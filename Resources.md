@@ -2,6 +2,7 @@
 ### Integrated Circuits
 Atmel Atmega328P [Datasheet](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf)<br>
 FTDI FT232R [Datasheet](http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232R.pdf)  
+ISSI IS62 SRAM [Datasheet](http://www.mouser.com/ds/2/198/IS62-65WVS0648FALL-BLL-1147350.pdf) <br>  
 TI 8:2x1 MUX [Datasheet](http://www.ti.com/lit/ds/symlink/ts3a27518e.pdf) <br>
 
 ### Transistors
