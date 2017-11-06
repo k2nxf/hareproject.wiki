@@ -1,6 +1,6 @@
 ## Project Specific
-[Project Design Specification](https://github.com/k2nxf/hareproject/wiki/Product-Design-Specification)  
-[Bill of Materials](https://docs.google.com/document/d/1LwoUheSsrTmCxnvpKU2BBQXkDIldlElFblJ_o4rkGsc/edit#)
+[Project Design Specification](https://github.com/k2nxf/hareproject/wiki/Product-Design-Specification) <br>
+[Bill of Materials](https://docs.google.com/document/d/1LwoUheSsrTmCxnvpKU2BBQXkDIldlElFblJ_o4rkGsc/edit#) <br>
 [Rsources](https://github.com/k2nxf/hareproject/wiki/Resources)
 
 ## Schematics
