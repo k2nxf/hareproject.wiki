@@ -36,8 +36,8 @@
 
 ### Test Results
 * Measured noise floor is -42.6 dB below the the input signal
-* Most likely acceptable performance with added gain on input signal
-<br>
+* Most likely acceptable performance with added gain on input signal<br>
+
 ![](https://github.com/k2nxf/hareproject/raw/master/measurements/HARE_PWMDAC_20171105c.png)
 
 ## Analog Input/Output Circuitry 
