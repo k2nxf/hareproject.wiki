@@ -219,6 +219,21 @@
 * Second design review
 * Hardware initialization and DSP effect development
 
+**Ryan Fallis 11/05/2017** <br>
+`--- Last Week ---`<br>
+`* Test VCA with PWM control voltage`<br>
+`* Got more familiar with Eagle CAD and Git`<br>
+<br>
+`--- Next Week ---`<br>
+`* Test VCF and PWMDAC Filter `<br>
+`* Test Analog In/Out Circuitry`<br>
+`* Finalize LDR choice and build 12x`<br>
+`* Design Review`<br>
+<br>
+`--- Issues ---`<br>
+`* Need to reduce noise `<br>
+<br>
+
 ## Week 7
 * Layout board with completed modules
 * Continue testing and debug
