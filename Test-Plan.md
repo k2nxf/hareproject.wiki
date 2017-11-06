@@ -32,10 +32,12 @@
 ## PWM DAC Filter
 ### Test Case
 * Ideally -60dB at 32.5 kHz
+* Input signal of 0.55 V @ 1 kHz
 
 ### Test Results
-* Measured noise floor is -42.6 dB below the noise floor<br>
-
+* Measured noise floor is -42.6 dB below the the input signal
+* Most likely acceptable performance with added gain on input signal
+<br>
 ![](https://github.com/k2nxf/hareproject/raw/master/measurements/HARE_PWMDAC_20171105c.png)
 
 ## Analog Input/Output Circuitry 
