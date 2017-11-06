@@ -34,7 +34,8 @@
 * Ideally -60dB at 32.5 kHz
 
 ### Test Results
-* Measured noise floor is -42.6 dB below the noise floor
+* Measured noise floor is -42.6 dB below the noise floor<br>
+
 ![](https://github.com/k2nxf/hareproject/raw/master/measurements/HARE_PWMDAC_20171105c.png)
 
 ## Analog Input/Output Circuitry 
