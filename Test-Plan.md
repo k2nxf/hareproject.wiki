@@ -45,7 +45,17 @@
 * Input signal pass-through at unity gain or better
 
 ### Test Result 
-* Not yet performed
+* CH1: Input signal
+* CH2: Output signal
+* Maximum input signal before clipping
+* Added feedback capacitor to attenuate frequencies > 10 kHz
+<br>
+
+**ANALOG INPUT: Gain 4.05 @ 1 kHz**
+![](https://github.com/k2nxf/hareproject/raw/master/measurements/HARE_Analog_input_20171105a.png)
+
+**ANALOG OUTPUT: Gain 8.07 @ 1 kHz**
+![](https://github.com/k2nxf/hareproject/raw/master/measurements/HARE_Analog_out_20171105a.png)
 
 ## Digital Signal Processor
 ### Test Case
