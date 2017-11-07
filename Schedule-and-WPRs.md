@@ -250,6 +250,20 @@
 `* Milling 16 mil traces for surface mount components is a challenge. `<br>
 <br>
 
+**Adam Oester 10/31/2017** <br>
+`--- Last Week ---`<br>
+`* Test/breadboard Analog input`<br>
+`* Test/breadboard Analog output`<br>
+`* Research ATmega328p bare metal "analog read" function`<br>
+<br> 
+`--- Next Week ---`<br>
+`* Design Review`<br>
+`* Begin board Layout`<br>
+`* Research ATmega328p bare metal "analog write" function`<br>
+`* Write basic psuedo-code for DSP effects`<br>
+<br>
+`--- Issues ---`<br>
+`* Still fighting with git `<br>
 
 ## Week 7
 * Layout board with completed modules
