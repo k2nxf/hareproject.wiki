@@ -10,6 +10,7 @@
 | Blue      | 380 - 100k   |
 | Yellow    | 500 - 100k   |
 | Red       | 600 - 100k   |
+| White     | 280 - 1M     |
 
 ## Voltage-controlled Amplifier (VCA)
 ### Test Case
