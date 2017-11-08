@@ -19,3 +19,5 @@ Molex USB Shielded IO Type B Receptacle [Datasheet](http://www.mouser.com/ds/2/2
 ## External Links
 [VCA Techniques](http://sound.whsites.net/articles/vca-techniques.html)<br>
 [Open Music Labs - PWM DAC](http://wiki.openmusiclabs.com/wiki/PWMDAC)
+[External Memory Ref.](http://www.instructables.com/id/Interface-an-SRAM-bus-to-your-arduino/) <br>
+[External Memory Ref.](https://ucexperiment.wordpress.com/2013/02/26/more-memory-arduino-and-23lc1024/) <br>
