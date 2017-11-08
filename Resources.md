@@ -4,11 +4,11 @@ Atmel Atmega328P [Datasheet](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-M
 FTDI FT232R [Datasheet](http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232R.pdf)  
 ISSI IS62 SRAM [Datasheet](http://www.mouser.com/ds/2/198/IS62-65WVS0648FALL-BLL-1147350.pdf) <br>
 TI 8:2x1 MUX [Datasheet](http://www.ti.com/lit/ds/symlink/ts3a27518e.pdf) <br>
+MCP4921 12-bit DAC [Datasheet](http://www.mouser.com/ds/2/268/21897a-70809.pdf)
 
-### Transistors
-[BS170 N-Channel MOSFET Datasheet](https://www.onsemi.com/pub/Collateral/BS170-D.PDF)<br>
-[2N3904 Datasheet](http://www.mouser.com/ds/2/149/2N3904-82270.pdf)<br>
-[2N3906 Datasheet](http://www.mouser.com/ds/2/149/2N3906-888380.pdf)<br>
+### Operational Amplifiers
+TI NE5532P [Datasheet](http://www.ti.com/lit/ds/symlink/ne5532.pdf)
+ROHM BA4560 [Datasheet](http://www.mouser.com/ds/2/348/ba4560xxx-e-372241.pdf)
 
 ### Connectors
 Molex USB Shielded IO Type B Receptacle [Datasheet](http://www.mouser.com/ds/2/276/0670689000_IO_CONNECTORS-172150.pdf) <br> 
