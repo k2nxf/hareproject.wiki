@@ -265,6 +265,17 @@
 `--- Issues ---`<br>
 `* Still fighting with git `<br>
 
+**Zachary Clark-Williams: 11/08/2017** <br>
+`--- Last Week ---`<br>
+`*Continue developing initialization script`<br>
+`*R&D External SRAM Expansion`<br>
+<br>
+`--- Next Week ---`<br>
+`*Build Memory access file to allow easy of use with external memory`<br>
+<br>
+`--- Issues ---`<br>
+`*Need to more time to develop initialization script`<br>
+
 ## Week 7
 * Layout board with completed modules
 * Continue testing and debug
