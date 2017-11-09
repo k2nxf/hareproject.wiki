@@ -60,7 +60,7 @@
 
 ## Digital Signal Processor
 ### Test Case
-* Input to output pass-through 
+* Input to output pass-through (ADC->DAC)
 
 ### Test Result 
 * Not yet performed
