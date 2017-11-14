@@ -295,6 +295,17 @@
 `* PWM outputs are generate noise even through the LEDs. `<br>
 <br>
 
+**Zachary Clark-Williams: 11/13/2017** <br>
+`--- Last Week ---`<br>
+`*Build Memory access file to allow easy of use with external memory`<br>
+`*Fix pcb schematic issues`<br>
+<br>
+`--- Next Week ---`<br>
+`*Program the memory functions`<br>
+`*Set up the bootloader program to work through USB-FT232R to the Atmega`<br>
+<br>
+`--- Issues ---`<br>
+`*Need to create eagle model for the SRAM chip`<br>
 
 ## Week 8
 * Assembly of first prototype board
