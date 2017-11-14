@@ -279,6 +279,22 @@
 ## Week 7
 * Layout board with completed modules
 * Continue testing and debug
+<br>
+
+**Abram Morphew: 11/13/2017** <br>
+`--- Last Week ---`<br>
+`* Added first order low pass filter to PWM output to filter noise from control voltage`<br>
+`* Created PWM and ADC control utilities for ATMega328P`<br>
+`* Began working with MCP4921 12-bit DAC to improve audio fidelity`<br>
+<br>
+`--- Next Week ---`<br>
+`* Finish any tweaks to improve noise floor on prototype`<br>
+`* Get supplies for soldering SMT components`<br>
+<br>
+`--- Issues ---`<br>
+`* PWM outputs are generate noise even through the LEDs. `<br>
+<br>
+
 
 ## Week 8
 * Assembly of first prototype board
