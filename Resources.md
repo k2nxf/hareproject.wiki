@@ -17,6 +17,9 @@
 ### Misc. Hardware
 * [Hammond 1590BB Enclosure](http://www.hammondmfg.com/pdf/1590BB.pdf)<br>
 
+### AVR Libraries
+* [AVR SPI Library](https://code.google.com/archive/p/rocketnumbernine/downloads)<br>
+
 ## External Links
 [VCA Techniques](http://sound.whsites.net/articles/vca-techniques.html)<br>
 [Open Music Labs - PWM DAC](http://wiki.openmusiclabs.com/wiki/PWMDAC)<br>
