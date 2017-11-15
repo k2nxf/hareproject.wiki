@@ -17,6 +17,7 @@
 ### Misc. Hardware
 * [Hammond 1590BB Enclosure](http://www.hammondmfg.com/pdf/1590BB.pdf)<br>
 
+## Firmware Development
 ### AVR Libraries
 * [AVR SPI Library](https://code.google.com/archive/p/rocketnumbernine/downloads)<br>
 
