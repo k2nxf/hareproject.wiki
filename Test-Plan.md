@@ -63,5 +63,6 @@
 * Input to output pass-through (ADC->DAC)
 
 ### Test Result 
-* Not yet performed
+**SPI COMMUNICATION TEST: SCK on CH1 / MOSI on CH2**
+![](https://github.com/k2nxf/hareproject/raw/master/measurements/HARE_SPI_SCK_MOSI_20171115.png)
 
