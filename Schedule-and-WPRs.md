@@ -307,6 +307,18 @@
 `--- Issues ---`<br>
 `*Need to create eagle model for the SRAM chip`<br>
 
+**Ryan Fallis 11/15/2017** <br>
+`--- Last Week ---`<br>
+`* Ran PWMDAC filter test using Real-time Spectrum Analyzer`<br>
+<br>
+`--- Next Week ---`<br>
+`* Work on effects code`<br>
+`* Eagle CAD board layout`<br>
+<br>
+`--- Issues ---`<br>
+`* Quantum Mechanics`<br>
+
+
 ## Week 8
 * Assembly of first prototype board
 * Continue testing and debug
