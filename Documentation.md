@@ -7,7 +7,7 @@
 [Master EagleCAD Schematic](https://github.com/k2nxf/hareproject/blob/master/schematics/HARE%20-%20Master%20Schematic%20v1.0.sch)
 
 ## Prototype and Test
-![Prototype Testing Board](http://abrammorphew.com/notes/wp-content/uploads/2017/11/hare_project-dev_board.jpg)
+![Prototype Testing Board](http://abrammorphew.com/notes/wp-content/uploads/2017/11/wp-1510875178990.jpg)
 The picture above shows a prototyping setup created by mounting some breadboards and an Arduino Duemilanove. 
 
 
