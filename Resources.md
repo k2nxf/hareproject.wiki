@@ -7,6 +7,9 @@
 * MCP4921 12-bit DAC [Datasheet](http://www.mouser.com/ds/2/268/21897a-70809.pdf)<br>
 * Littlefuse [Datasheet](http://www.mouser.com/ds/2/240/Littelfuse_Fuse_251_253_Datasheet.pdf-522535.pdf)<br>
 
+### Switches
+* Grayhill SMT Pushbutton Switch [Datasheet](http://www.mouser.com/ds/2/626/Tact_95C06-335474.pdf)
+
 ### Operational Amplifiers
 * TI NE5532P [Datasheet](http://www.ti.com/lit/ds/symlink/ne5532.pdf)<br>
 * ROHM BA4560 [Datasheet](http://www.mouser.com/ds/2/348/ba4560xxx-e-372241.pdf)<br>
