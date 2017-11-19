@@ -48,7 +48,6 @@
 ### Test Result 
 * CH1: Input signal
 * CH2: Output signal
-* Maximum input signal before clipping
 * Added feedback capacitor to attenuate frequencies > 10 kHz
 <br>
 
