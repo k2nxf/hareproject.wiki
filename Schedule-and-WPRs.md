@@ -250,7 +250,7 @@
 `* Milling 16 mil traces for surface mount components is a challenge. `<br>
 <br>
 
-**Adam Oester 10/31/2017** <br>
+**Adam Oester 11/06/2017** <br>
 `--- Last Week ---`<br>
 `* Test/breadboard Analog input`<br>
 `* Test/breadboard Analog output`<br>
@@ -318,6 +318,19 @@
 `--- Issues ---`<br>
 `* Quantum Mechanics`<br>
 
+**Adam Oester 11/16/2017** <br>
+`--- Last Week ---`<br>
+`* Design Review`<br>
+`* Finish board Layout and send to OSHpark for Tapeout`<br>
+`* Research ATmega328p bare metal "analog write" function`<br>
+`* Write basic psuedo-code for DSP effects`<br>
+<br> 
+`--- Next Week ---`<br>
+`* Get soldering supplies and polish up SMT skills `<br>
+`* Ensure we have all the parts on the BOM `<br>
+<br>
+`--- Issues ---`<br>
+`* Having some issues with eagle board and schematic getting out of sync `<br>
 
 ## Week 8
 * Assembly of first prototype board
