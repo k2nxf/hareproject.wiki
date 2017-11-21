@@ -335,6 +335,20 @@
 ## Week 8
 * Assembly of first prototype board
 * Continue testing and debug
+<br>
+**Adam Oester 11/21/2017** <br>
+`--- Last Week ---`<br>
+`* Get soldering supplies and polish up SMT skills `<br>
+`* Ensure we have all the parts on the BOM `<br>
+<br> 
+`--- Next Week ---`<br>
+`* Take a few breaths before the boards arrive and madness begins`<br>
+`* Make parts kits for each board `<br>
+`* Begin HARE power on tests`<br>
+`* Begin module by module bring up of HARE`<br>
+<br>
+`--- Issues ---`<br>
+`* None so far this week! `<br>
 
 ## Week 9
 * Finish assembly of all boards
