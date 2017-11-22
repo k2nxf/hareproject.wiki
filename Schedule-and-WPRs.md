@@ -351,7 +351,7 @@
 `--- Issues ---`<br>
 `* None so far this week! `<br>
 
-**Abram Morphew: 11/13/2017** <br>
+**Abram Morphew: 11/21/2017** <br>
 `--- Last Week ---`<br>
 `* Updated ADC routines to meet preferred sampling rate on ATMega328`<br>
 `* Updated values DAC output filter to concur match DNL and INL figures from DAC`<br>
@@ -376,7 +376,8 @@
 `* Design and make enclosure stencils`<br>
 <br>
 `--- Issues ---`<br>
-`* Quantum Mechanics`<br>
+`* Winter is coming`<br>
+
 ## Week 9
 * Finish assembly of all boards
 * Final testing and debugging
