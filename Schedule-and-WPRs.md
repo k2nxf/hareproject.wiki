@@ -336,6 +336,7 @@
 * Assembly of first prototype board
 * Continue testing and debug
 <br>
+
 **Adam Oester 11/21/2017** <br>
 `--- Last Week ---`<br>
 `* Get soldering supplies and polish up SMT skills `<br>
@@ -349,6 +350,20 @@
 <br>
 `--- Issues ---`<br>
 `* None so far this week! `<br>
+
+**Abram Morphew: 11/13/2017** <br>
+`--- Last Week ---`<br>
+`* Updated ADC routines to meet preferred sampling rate on ATMega328`<br>
+'* Updated values DAC output filter to concur match DNL and INL figures from DAC'<br>
+`* Added PWM to DC converter to reduce noise on VCA controls`<br>
+<br>
+`--- Next Week ---`<br>
+`* Build up boards`<br>
+`* Prepare enclosures for setup`<br>
+<br>
+`--- Issues ---`<br>
+`* None at the moment... calm before the storm. `<br>
+<br>
 
 ## Week 9
 * Finish assembly of all boards
