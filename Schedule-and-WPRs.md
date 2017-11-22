@@ -354,7 +354,7 @@
 **Abram Morphew: 11/13/2017** <br>
 `--- Last Week ---`<br>
 `* Updated ADC routines to meet preferred sampling rate on ATMega328`<br>
-'* Updated values DAC output filter to concur match DNL and INL figures from DAC'<br>
+`* Updated values DAC output filter to concur match DNL and INL figures from DAC`<br>
 `* Added PWM to DC converter to reduce noise on VCA controls`<br>
 <br>
 `--- Next Week ---`<br>
@@ -365,6 +365,18 @@
 `* None at the moment... calm before the storm. `<br>
 <br>
 
+**Ryan Fallis 11/21/2017** <br>
+`--- Last Week ---`<br>
+`* Board Layout design review`<br>
+<br>
+`--- Next Week ---`<br>
+`* Bring up HARE PCBs`<br>
+`* Test individual modules during bring up`<br>
+`* Work on enclosure setup`<br>
+`* Design and make enclosure stencils`<br>
+<br>
+`--- Issues ---`<br>
+`* Quantum Mechanics`<br>
 ## Week 9
 * Finish assembly of all boards
 * Final testing and debugging
