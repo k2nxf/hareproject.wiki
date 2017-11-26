@@ -378,6 +378,18 @@
 `--- Issues ---`<br>
 `* Winter is coming`<br>
 
+**Zachary Clark-Williams: 11/21/2017** <br>
+`--- Last Week ---`<br>
+`*Set up the bootloader program to work through USB-FT232R to the Atmega`<br>
+`*Program the memory functions`<br>
+<br>
+`--- Next Week ---`<br>
+`*Solder components to board`<br>
+`*Finish SRAM communication function`<br>
+<br>
+`--- Issues ---`<br>
+`*Need to drill and test parts of PCB for correct working`<br>
+
 ## Week 9
 * Finish assembly of all boards
 * Final testing and debugging
