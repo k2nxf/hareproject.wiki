@@ -409,6 +409,20 @@
 `--- Issues ---`<br>
 `* Finals are coming`<br>
 
+**Abram Morphew: 11/21/2017** <br>
+`--- Last Week ---`<br>
+`* Received boards from OSHPark`<br>
+`* Built-up board and tested power plane`<br>
+
+<br>
+`--- Next Week ---`<br>
+`* Finish board bring up procedures and test digital comm systems`<br>
+`* Prepare enclosures for drilling`<br>
+<br>
+`--- Issues ---`<br>
+`* Some parts hadn't been ordered. Waiting on those to arrive.`<br>
+<br>
+
 ## Week 10
 * Integrate hardware
 * Complete final builds
