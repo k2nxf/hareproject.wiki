@@ -409,7 +409,7 @@
 `--- Issues ---`<br>
 `* Finals are coming`<br>
 
-**Abram Morphew: 11/21/2017** <br>
+**Abram Morphew: 11/29/2017** <br>
 `--- Last Week ---`<br>
 `* Received boards from OSHPark`<br>
 `* Built-up board and tested power plane`<br>
