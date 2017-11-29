@@ -395,6 +395,20 @@
 * Final testing and debugging
 * Send off boards to Oshpark
 
+**Ryan Fallis 11/28/2017** <br>
+`--- Last Week ---`<br>
+`* HARE PCB bring up`<br>
+`* Last minute part order`<br>
+<br>
+`--- Next Week ---`<br>
+`* Complete PCB bring up`<br>
+`* MCU test`<br>
+`* Work on enclosure setup`<br>
+`* Design and make enclosure stencils`<br>
+<br>
+`--- Issues ---`<br>
+`* Finals next week`<br>
+
 ## Week 10
 * Integrate hardware
 * Complete final builds
