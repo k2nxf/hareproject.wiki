@@ -413,7 +413,6 @@
 `--- Last Week ---`<br>
 `* Received boards from OSHPark`<br>
 `* Built-up board and tested power plane`<br>
-
 <br>
 `--- Next Week ---`<br>
 `* Finish board bring up procedures and test digital comm systems`<br>
