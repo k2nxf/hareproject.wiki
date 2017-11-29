@@ -407,7 +407,7 @@
 `* Design and make enclosure stencils`<br>
 <br>
 `--- Issues ---`<br>
-`* Finals next week`<br>
+`* Finals are coming`<br>
 
 ## Week 10
 * Integrate hardware
