@@ -442,7 +442,7 @@
 * Complete final builds
 * Final documentation review
 
-**Adam Oester 11/30/2017** <br>
+**Adam Oester 12/5/2017** <br>
  
 `--- Last Week ---`<br>
 `* Finish Bring up/power on tests`<br>
