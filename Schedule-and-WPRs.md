@@ -422,10 +422,40 @@
 `* Some parts hadn't been ordered. Waiting on those to arrive.`<br>
 <br>
 
+**Adam Oester 11/30/2017** <br>
+`--- Last Week ---`<br>
+`* Take a few breaths before the boards arrive and madness begins`<br>
+`* Make parts kits for each board `<br>
+`* Begin HARE power on tests`<br>
+`* Begin module by module bring up of HARE`<br>
+<br> 
+`--- Next Week ---`<br>
+`* Finish Bring up/power on tests`<br>
+`* Verify bootloader and rom burn functionality`<br>
+`* Verify firmware performs correct functions`<br>
+<br>
+`--- Issues ---`<br>
+`* FT232RL's are confusing...`<br>
+
 ## Week 10
 * Integrate hardware
 * Complete final builds
 * Final documentation review
+
+**Adam Oester 11/30/2017** <br>
+ 
+`--- Last Week ---`<br>
+`* Finish Bring up/power on tests`<br>
+`* Verify bootloader and rom burn functionality`<br>
+`* Verify firmware performs correct functions`<br>
+<br>
+`--- Final Items ---`<br>
+`* finish modding boards for bootloader buring functionality`<br>
+`* create slides for presentation`<br>
+`* drill holes and polish enclosure for hare`<br>
+`* Final review of all documentation`<br>
+`--- Issues ---`<br>
+`* I've got a guitar pedal...Now I need to buy an electric guitar and amp.`<br>
 
 ## Week 11
 * Present and Demo Project
