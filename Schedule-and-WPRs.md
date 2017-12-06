@@ -437,6 +437,17 @@
 `--- Issues ---`<br>
 `* FT232RL's are confusing...`<br>
 
+**Zachary Clark-Williams: 11/30/2017** <br>
+`--- Last Week ---`<br>
+`*Finalize digital parts of schematic and layout`<br>
+`*Reacquaint with avrdude and how to boot load`<br>
+<br>
+`--- Next Week ---`<br>
+`*Solder parts to board and test each module`<br>
+<br>
+`--- Issues ---`<br>
+`*No time for SRAM communication function!`<br>
+
 ## Week 10
 * Integrate hardware
 * Complete final builds
@@ -456,6 +467,18 @@
 `* Final review of all documentation`<br>
 `--- Issues ---`<br>
 `* I've got a guitar pedal...Now I need to buy an electric guitar and amp.`<br>
+
+**Zachary Clark-Williams: 11/30/2017** <br>
+`--- Last Week ---`<br>
+`*Solder Components to board and test each step and part/module`<br>
+<br>
+`--- Next Week ---`<br>
+`*Enclosure drilling and mounting`<br>
+`*Finalize board build and start testing`<br>
+<br>
+`--- Issues ---`<br>
+`*No time for SRAM communication function!`<br>
+`*Boot loader not working as pre-set!`<br>
 
 ## Week 11
 * Present and Demo Project
