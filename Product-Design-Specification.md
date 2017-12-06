@@ -1,7 +1,7 @@
 ## Team Information
 Authors: Abram Morphew, Adam Oester, Ryan Fallis, and Zachary Clark-Williams<br>
 Team: #13<br>
-Date Last Revised: 10-18-2017<br>
+Date Last Revised: 12-5-2017<br>
 
 ![](https://raw.githubusercontent.com/k2nxf/hareproject/master/documents/feature%20layout.jpg)
 
@@ -33,9 +33,8 @@ The H.A.R.E project is a digitally-controlled, hackable audio effect platform in
 - 2 Loadable effects
 - MC Should be an Atmega328P
 - USB plug should be Molex USB shielded IO type B receptacle
-- Program-ability should utilize USB to TWI using FT260
-- Atmega328P Pins 28 and 27 should be MUXed to allow for FT260 input for programming and ADC IO capabilities
-- When in program mode, i.e. loading a new effect to the pedal, the USB connection to the port should disable all output pins placing the board in a program-only stasis. This will be accomplished by taping into the Molex to FT260 lines and routing the input verification signal to a system interrupt pin.
+- Program-ability should utilize FT232 for USB to UART programmability
+- When in program mode, i.e. loading a new effect to the pedal, the USB connection to the port should disable all output pins placing the board in a program-only stasis. This will be accomplished by taping into the Molex to FT232 lines and routing the input verification signal to a system interrupt pin.
 
 ### May
 - 4 Loadable effects
