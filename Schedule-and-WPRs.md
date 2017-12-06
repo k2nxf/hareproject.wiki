@@ -480,6 +480,20 @@
 `*No time for SRAM communication function!`<br>
 `*Boot loader not working as pre-set!`<br>
 
+**Abram Morphew: 12/05/2017** <br>
+`--- Last Week ---`<br>
+`* Serial communication debugging`<br>
+`* Performed initial DC checks for devices on both power planes`<br>
+`* Continued firmware development for effects and SRAM functionality`<br>
+<br>
+`--- Next Week ---`<br>
+`* Drill and mount the circuit boards in the enclosures`<br>
+`* Improve ADC noise cancellation if possible`<br>
+<br>
+`--- Issues ---`<br>
+`* Just needs to be gussied up for the ball`<br>
+<br>
+
 ## Week 11
 * Present and Demo Project
 
