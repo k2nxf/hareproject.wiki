@@ -26,7 +26,7 @@ The H.A.R.E project is a digitally-controlled, hackable audio effect platform in
 - 1 VCA - Controllable 4V range falling between 0 - 5V (approximately 20mV steps)
 - 1 VCF - Capable of filtering signals from 100Hz to 15kHz
 - Microcontroller must be used
-- Must use 75% SMT devices and hand soldered
+- Must use 25% SMT devices and hand soldered
 - PCB must be a minimum of 2 layers and between 1 - 16 in^2 in area
 
 ### Should
