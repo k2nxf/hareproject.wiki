@@ -1,4 +1,8 @@
+## Extensive Final Product Test Plan
+Hareproject test plan can be found here
 
+## Module Testing
+<br>
 ## LDR Resistance
 ### Test Case
 * determine LDR resistance range using multiple color LEDs
