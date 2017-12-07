@@ -1,7 +1,7 @@
 ## Project Specific
 [Project Design Specification](https://github.com/k2nxf/hareproject/wiki/Product-Design-Specification) <br>
 [Bill of Materials](https://docs.google.com/document/d/1LwoUheSsrTmCxnvpKU2BBQXkDIldlElFblJ_o4rkGsc/edit#) <br>
-[Rsources](https://github.com/k2nxf/hareproject/wiki/Resources)
+[Resources](https://github.com/k2nxf/hareproject/wiki/Resources)
 
 ## Schematics
 [Master EagleCAD Schematic](https://github.com/k2nxf/hareproject/blob/master/schematics/HARE%20-%20Master%20Schematic%20v1.0.sch)
