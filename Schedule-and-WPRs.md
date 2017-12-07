@@ -494,6 +494,18 @@
 `* Just needs to be gussied up for the ball`<br>
 <br>
 
+**Ryan Fallis 12/6/2017** <br>
+`--- Last Week ---`<br>
+`* Solder all parts to board`<br>
+`* Test DC power planes `<br>
+`* Mod the hell outta the board`<br>
+`--- Next Week ---`<br>
+`* Make enclosure drill template`<br>
+`* Complete build`<br>
+`* Play guitar through the HARE beast`<br>
+`--- Issues ---`<br>
+`* My board is being a baby about it`<br>
+
 ## Week 11
 * Present and Demo Project
 
