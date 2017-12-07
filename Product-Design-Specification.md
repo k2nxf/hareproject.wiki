@@ -34,7 +34,6 @@ The H.A.R.E project is a digitally-controlled, hackable audio effect platform in
 - MC Should be an Atmega328P
 - USB plug should be Molex USB shielded IO type B receptacle
 - Program-ability should utilize FT232 for USB to UART programmability
-- When in program mode, i.e. loading a new effect to the pedal, the USB connection to the port should disable all output pins placing the board in a program-only stasis. This will be accomplished by taping into the Molex to FT232 lines and routing the input verification signal to a system interrupt pin.
 
 ### May
 - 4 Loadable effects
@@ -42,4 +41,5 @@ The H.A.R.E project is a digitally-controlled, hackable audio effect platform in
 - Battery operate-able
 - Expertly designed graphics
 - STM32F4 processor upgrade
+- External Serial SRAM Memory Expansion
 
