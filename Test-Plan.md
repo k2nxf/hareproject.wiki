@@ -1,10 +1,8 @@
 ## Extensive Final Product Test Plan
 Hareproject test plan can be found [here](https://github.com/k2nxf/hareproject/blob/master/documents/Team%2013%20-%20HW%207%20Test%20Plan.pdf)
-
-## Module Testing
 <br>
-## LDR Resistance
-### Test Case
+## Module Testing
+### LDR Resistance - Test Case
 * determine LDR resistance range using multiple color LEDs
 * Vcc = 5V with max current of 30 mA
 
